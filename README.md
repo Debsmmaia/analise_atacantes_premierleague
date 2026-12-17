@@ -4,9 +4,8 @@ Estudo exploratório em **Python** focado no desempenho, eficiência de finaliza
 
 ---
 
-## 🎯 Perguntas de Negócio
+## 🎯 Perguntas a serem respondidas:
 
-### Perguntas a serem respondidas:
 - **Qual é o jogador mais letal em campo?** 
 - **Qual jogador acerta mais gols em relação a quantidade de chutes?** 
 - **Qual atacante tem a melhor pontaria?**
