@@ -35,9 +35,10 @@ Estudo exploratório em **Python** focado no desempenho, eficiência de finaliza
 | Métrica | Fórmula | O que mede |
 | :--- | :--- | :--- |
 | **`Gols_Por_90`** | `Gols_Jogador / Qtd_Jogos_Completos` | Frequência de gols por partida completa |
-| **`Gols_Sem_Penalti`** | `Gols_Jogador - Gols_Penalti` | Capacidade de marcar com bola rolando (removi pênaltis) |
-| **`Precisao_chute_%`** | `(Chutes_Alvo / Total_chutes) * 100` | Qualidade da mira |
-| **`Pct_Gols_Clube`** | `(Gols_Jogador / Gols_Clube) * 100` | Grau de dependência do clube |
+| **`Gols_Sem_Penalti`** | `Gols_Jogador - Gols_Penalti` | Capacidade de marcar com bola rolando (sem pênaltis) |
+| **`Taxa_Conversao_%`** | `(Gols_Jogador / Total_chutes) * 100` | Eficiência: percentual de chutes que viram gol |
+| **`Precisao_chute_%`** | `(Chutes_Alvo / Total_chutes) * 100` | Qualidade da mira (chutes no alvo) |
+| **`Dependencia_time`** | `(Gols_Jogador / Gols_Clube) * 100` | Grau de dependência do clube em relação ao atacante |
 
 ---
 
